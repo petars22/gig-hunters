@@ -31,8 +31,13 @@ lerna-debug.log*
 .env.*
 !.env.example
 *.local
+appsettings.json
+appsettings.Development.json
+appsettings.*.json
+!appsettings.example.json
 appsettings.Local.json
 appsettings.*.Local.json
+appsettings.*.local.json
 secrets.json
 
 # OS files
