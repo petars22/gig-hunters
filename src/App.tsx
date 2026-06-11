@@ -1,11 +1,14 @@
 import { BrowserRouter } from 'react-router-dom'
 import './App.css'
 import AppRoutes from './router/AppRoutes'
+import AuthBootstrap from './components/guards/AuthBootstrap'
 
 function App() {
   return (
     <BrowserRouter>
-      <AppRoutes />
+      <AuthBootstrap>
+        <AppRoutes />
+      </AuthBootstrap>
     </BrowserRouter>
   )
 }
